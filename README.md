@@ -157,7 +157,6 @@ También permite comprobar que las emisiones totales y las emisiones per cápita
 
 Finalmente, el proyecto ha permitido poner en práctica conocimientos de Python, Pandas y visualización de datos, desarrollando un flujo de trabajo completo de análisis exploratorio.
 
-```
 
 ## 👩‍💻 10. Autoras
 
