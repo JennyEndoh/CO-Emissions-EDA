@@ -161,12 +161,19 @@ Finalmente, el proyecto ha permitido poner en práctica conocimientos de Python,
 ## 👩‍💻 10. Autoras
 
 **Jennifer** 
+
 **Alejandra** 
+
 **Daniela**
+
 **Fiorella**
+
 **Ana**
+
 **Olena**
+
 **Maria Jesus**
+
 
 
 Este proyecto forma parte de mi proceso de aprendizaje y desarrollo de habilidades en análisis de datos.
